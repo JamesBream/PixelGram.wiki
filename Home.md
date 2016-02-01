@@ -5,10 +5,10 @@ Welcome to the WallpaperShare wiki!
 
 This roadmap assumes that the week's work is in a demonstrable state for the Thursday meeting.
 
-##Week 1
+##~~Week 1~~
 * Introduction/Ideas
 
-##Week 2
+##~~Week 2~~
 * Idea Planning
 
 ##Week 3
