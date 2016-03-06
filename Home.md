@@ -1,7 +1,4 @@
-Welcome to the WallpaperShare wiki!
-
-
-#Roadmap
+#PixelGram Project Roadmap
 
 This roadmap assumes that the week's work is in a demonstrable state for the Thursday meeting.
 
@@ -11,7 +8,7 @@ This roadmap assumes that the week's work is in a demonstrable state for the Thu
 ##~~Week 2~~
 * Idea Planning
 
-##Week 3
+##~~Week 3~~
 * Basic Prototype (James)
   - A starting point for the app, something that the rest of the team is able to use set up their development environment.
   - First commit
@@ -23,7 +20,38 @@ This roadmap assumes that the week's work is in a demonstrable state for the Thu
 * Gantt Chart (Tom)
   - Suspect this will be a constantly evolving document. Need to discuss how to best manage this.
   
-##Week 4 and Onwards... (TBD)
+##~~Week 4~~
+* Visual progress on the app towards some basic functionality.
+* App Name (decided: PixelGram)
+* Everyone on-board with backend development
+
+##~~Week 5~~
+* Python/MySQL interaction, app should be able to interact in a basic manner with a database. (James)
+* Investigate the flexibilities of Bootstrap. (Tom)
+* Re-design the initial product designs to refocus on Web rather than Android. (Elena)
+
+##~~Week 6~~
+* Implement session handling, full MySQL database interaction and secure user handling. (James)
+* Get everyone onboard with Python development.
+* **Performance Review Week**
+
+##~~Week 7~~
+* Continued work on re-design - finalised by the week's end. (Elena)
+* Investigate Pillow Imaging Library & produce a proof of concept for an image re-sizer(Tom)
+* Expand MySQL capabilities with a larger range of stored procedures (James)
+
+##Week 8
+* Begin creation of user interface around bootstrap. (Elena?)
+* Integrate Pillow into backend. (Tom?)
+* Allow uploading of photos & produce a user feed to complement the profile. (James?)
+
+_Week 8 tasks need further separation._
+
+
+
+
+## Unassigned & extraneous
+
 * Feed (Main Page)
   - Should show posts from other users that are on the user's follow list
   - May also show popular posts (above a certain number of 'likes'?)
@@ -39,4 +67,3 @@ This roadmap assumes that the week's work is in a demonstrable state for the Thu
   - Upload photos (Manage sizing, ideally we would downscale to all smaller devices - if the user wants)
   - Manage users (SQL database?)
   - Authenticate via open auth services (Facebook, Twitter, Google)
-
