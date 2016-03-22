@@ -40,7 +40,7 @@ This roadmap assumes that the week's work is in a demonstrable state for the Thu
 * Investigate Pillow Imaging Library & produce a proof of concept for an image re-sizer(Tom)
 * Expand MySQL capabilities with a larger range of stored procedures (James)
 
-##Week 8
+##~~Week 8 & 9~~
 * Begin creation of user interface around bootstrap. (Elena?)
 * Integrate Pillow into backend. (Tom?)
 * Allow uploading of photos & produce a user feed to complement the profile. (James?)
