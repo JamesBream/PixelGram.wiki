@@ -41,13 +41,30 @@ This roadmap assumes that the week's work is in a demonstrable state for the Thu
 * Expand MySQL capabilities with a larger range of stored procedures (James)
 
 ##~~Week 8 & 9~~
-* Begin creation of user interface around bootstrap. (Elena?)
-* Integrate Pillow into backend. (Tom?)
-* Allow uploading of photos & produce a user feed to complement the profile. (James?)
+* Begin creation of user interface around bootstrap. (Elena)
+* Integrate Pillow into backend. (Tom)
+* Allow uploading of photos & produce a user feed to complement the profile. (James)
 
-_Week 8 tasks need further separation._
+##~~Week 10~~
+* Implement user feed extra functionality - likes (James)
+* Continuation of bootstrap interface (Elena)
+* SQL sample data for testing (Tom)
 
+##~~Week 11~~
+* Continuation of bootstrap interface (Elena - **First goal review**)
+* SQL sample data for testing (Tom - **First goal review**)
+* Implement resizing module for multiple devices (James)
+* Harden app against SQL injection where needed (James)
 
+##~~Week 12~~
+* Verification of all data input (Tom)
+* Merge design branch successfully with master branch (Elena)
+* Set up AWS cloud infrastructure (James)
+
+##~~Week 13~~
+* Profile download functionality (James)
+* Deploy to AWS (James)
+* Testing/Bug fixing (All)
 
 
 ## Unassigned & extraneous
@@ -63,7 +80,7 @@ _Week 8 tasks need further separation._
   - Sorting of some kind (?)
 
 * Network Backend
-  - Needs to be platform independent (i.e. it should run on any cloud provider's systems easily)
-  - Upload photos (Manage sizing, ideally we would downscale to all smaller devices - if the user wants)
-  - Manage users (SQL database?)
+  - ~~Needs to be platform independent (i.e. it should run on any cloud provider's systems easily)~~
+  - ~~Upload photos (Manage sizing, ideally we would downscale to all smaller devices - if the user wants)~~
+  - ~~Manage users (SQL database?)~~
   - Authenticate via open auth services (Facebook, Twitter, Google)
